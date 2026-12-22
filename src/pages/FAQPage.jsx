@@ -12,7 +12,7 @@ export const faqData = [
   {
     question: "What is PHARMACCESS-2027?",
     answer:
-      "PHARMACCESS-2027, officially titled the “Real-World Evidence & Pharma Access Forum”, is a premier international conference focused on the use of real-world data and evidence to improve market access, reimbursement strategies, health economics, and patient outcomes. The forum brings together pharma leaders, HEOR experts, payers, regulators, clinicians, data scientists, startups, and policymakers.",
+      "PHARMACCESS-2027, officially titled the “Pharmaceutical Access & Policy Summit”, is a premier international conference focused on the use of real-world data and evidence to improve market access, reimbursement strategies, health economics, and patient outcomes. The forum brings together pharma leaders, HEOR experts, payers, regulators, clinicians, data scientists, startups, and policymakers.",
   },
   {
     question: "When and where will PHARMACCESS-2027 take place?",
