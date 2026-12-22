@@ -17,7 +17,7 @@ export const faqData = [
   {
     question: "When and where will PHARMACCESS-2027 take place?",
     answer:
-      "PHARMACCESS-2027 will be held on October 22–23, 2027, in Singapore, Singapore",
+      "PHARMACCESS-2027 will be held on March 22–23, 2027, in Singapore, Singapore",
   },
   {
     question: "What are the key highlights of PHARMACCESS-2027?",
